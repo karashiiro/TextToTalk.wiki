@@ -1,2 +1,3 @@
 This is a list of lexicons created by users. Comments on lexicons happen mostly in [this](https://github.com/karashiiro/TextToTalk/issues/43) issue.
-* [FFXIV Characters & Locations EN](https://github.com/karashiiro/TextToTalk/files/7533208/FFXIVCharacters.Locations.zip) by [johnysandels](https://github.com/johnysandels)
+* [FFXIV Characters & Locations](https://github.com/karashiiro/TextToTalk/files/7655269/FFXIVCharacters.Locations.zip) by [johnysandels](https://github.com/johnysandels)
+* [FFXIV Characters & Locations Polly](https://github.com/karashiiro/TextToTalk/files/7655268/FFXIVCharacters.Locations.Polly.zip) by [johnysandels](https://github.com/johnysandels)
