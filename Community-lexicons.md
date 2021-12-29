@@ -1,5 +1,5 @@
 This is a list of lexicons created by users. Comments on lexicons happen mostly in [this](https://github.com/karashiiro/TextToTalk/issues/43) issue.
 * [FFXIV Characters & Locations](https://github.com/karashiiro/TextToTalk/files/7766943/FFXIVCharacters.Locations.zip) by [johnysandels](https://github.com/johnysandels)
 * [FFXIV Characters & Locations Polly](https://github.com/karashiiro/TextToTalk/files/7766945/FFXIVCharacters.Locations.Polly.zip) by [johnysandels](https://github.com/johnysandels)
-* [Miscellaneous - System](https://downgit.github.io/#/home?url=https://github.com/karashiiro/TextToTalk/tree/main/lexicons/Miscellaneous-System) by [ryankhart](https://github.com/ryankhart)
-* [Miscellaneous - Amazon Polly](https://downgit.github.io/#/home?url=https://github.com/karashiiro/TextToTalk/tree/main/lexicons/Miscellaneous-Polly) by [ryankhart](https://github.com/ryankhart)
+* <a href="https://downgit.github.io/#/home?url=https://github.com/karashiiro/TextToTalk/tree/main/lexicons/Miscellaneous-System" target="_blank">Miscellaneous - System</a> by [ryankhart](https://github.com/ryankhart)
+* <a href="https://downgit.github.io/#/home?url=https://github.com/karashiiro/TextToTalk/tree/main/lexicons/Miscellaneous-Polly" target="_blank">Miscellaneous - Amazon Polly</a> by [ryankhart](https://github.com/ryankhart)
