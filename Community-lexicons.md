@@ -1,8 +1,14 @@
 This is a list of lexicons created by users. Comments on lexicons happen mostly in [this](https://github.com/karashiiro/TextToTalk/discussions/62) issue.
 
+
+
 For users on TextToTalk v1.12.0.0 or higher (using System or Amazon Polly doesn't matter):
 ---
-* Download the [community lexicon](https://downgit.github.io/#/home?url=https://github.com/karashiiro/TextToTalk/blob/main/lexicons/Characters-Locations-System) managed by [johnysandels](https://github.com/johnysandels) and [ryankhart](https://github.com/ryankhart)
+* Download the community lexicon managed by [johnysandels](https://github.com/johnysandels) and [ryankhart](https://github.com/ryankhart)
+
+  |[Download Community Lexicon](https://downgit.github.io/#/home?url=https://github.com/karashiiro/TextToTalk/blob/main/lexicons/Characters-Locations-System)|
+  |---|
+
 * Extract the .zip file.
 * In FFXIV, go to the TextToTalk configuration menu.
 * In the Synthesizer Settings tab, expand the "Voices" section.
