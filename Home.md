@@ -1,1 +1,5 @@
-Welcome to the TextToTalk wiki!
+Table of Contents
+---
+
+* [Community Lexicons](https://github.com/karashiiro/TextToTalk/wiki/Community-lexicons)
+* [Adding NPCs to the Ungendered Overrides List](https://github.com/karashiiro/TextToTalk/wiki/Adding-NPCs-to-the-Ungendered-Overrides-List)
