@@ -7,7 +7,7 @@ In this context, a lexicon is a file that contains instructions to the computer 
 Join the Discussion
 ---
 
-Join the discussion and suggest new mispronounced words to add to the community lexicon. GitHub pull requests are also welcome!
+Join the discussion and suggest new mispronounced words to add to the community lexicon. GitHub pull requests are also welcome! See readme page [here](https://github.com/karashiiro/TextToTalk/tree/main/lexicons) for instructions on how to contribute directly.
 
 |[Join The Discussion](https://github.com/karashiiro/TextToTalk/discussions/62)|
 |---|
