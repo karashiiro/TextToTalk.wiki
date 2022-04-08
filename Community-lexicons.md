@@ -1,5 +1,12 @@
 This is a list of lexicons created by users.
 
+What is a lexicon?
+---
+In this context, a lexicon is a file that contains instructions to the computer about how to pronounce certain words if they are being mispronounced.
+
+Join the Discussion
+---
+
 Join the discussion and suggest new mispronounced words to add to the community lexicon. GitHub pull requests are also welcome!
 
 |[Join The Discussion](https://github.com/karashiiro/TextToTalk/discussions/62)|
