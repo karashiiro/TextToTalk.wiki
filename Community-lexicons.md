@@ -2,7 +2,7 @@ This is a list of lexicons created by users. Comments on lexicons happen mostly 
 
 
 
-For users on TextToTalk v1.12.0.0 or higher (using System or Amazon Polly doesn't matter):
+For all users on TextToTalk v1.12.0.0 or higher:
 ---
 * Download the community lexicon managed by [johnysandels](https://github.com/johnysandels) and [ryankhart](https://github.com/ryankhart)
 
