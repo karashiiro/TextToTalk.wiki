@@ -2,7 +2,17 @@ This is a list of lexicons created by users. Comments on lexicons happen mostly 
 
 For users on TextToTalk v1.12.0.0 or higher (using System or Amazon Polly doesn't matter):
 ---
-* [FFXIVCharacters & Locations](https://downgit.github.io/#/home?url=https://github.com/karashiiro/TextToTalk/blob/main/lexicons/Characters-Locations-System) managed by [johnysandels](https://github.com/johnysandels) and [ryankhart](https://github.com/ryankhart)
+* Download the [community lexicon](https://downgit.github.io/#/home?url=https://github.com/karashiiro/TextToTalk/blob/main/lexicons/Characters-Locations-System) managed by [johnysandels](https://github.com/johnysandels) and [ryankhart](https://github.com/ryankhart)
+* Extract the .zip file.
+* In FFXIV, go to the TextToTalk configuration menu.
+* In the Synthesizer Settings tab, click on the "Open Lexicon" button.
+
+  <img width="246" alt="image" src="https://user-images.githubusercontent.com/3673962/162367653-2cda733a-c14d-4708-9eaf-2825e24b65b5.png">
+
+* Select the .pls file from the extracted lexicon download.
+* Click "Open"
+
+You should now have successfully installed the community lexicon!
 
 (Legacy) For users on TextToTalk v1.11.1.0 or lower and who are using Amazon Polly:
 ---
