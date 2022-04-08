@@ -1,10 +1,10 @@
 This is a list of lexicons created by users. Comments on lexicons happen mostly in [this](https://github.com/karashiiro/TextToTalk/discussions/62) issue.
 
-For users using System or Amazon Polly on TextToTalk v1.12.0.0 or higher:
+For users on TextToTalk v1.12.0.0 or higher (using System or Amazon Polly doesn't matter):
 ---
 * [FFXIVCharacters & Locations](https://downgit.github.io/#/home?url=https://github.com/karashiiro/TextToTalk/blob/main/lexicons/Characters-Locations-System) managed by [johnysandels](https://github.com/johnysandels) and [ryankhart](https://github.com/ryankhart)
 
-For users using Amazon Polly on TextToTalk v1.11.1.0 or lower:
+(Legacy) For users on TextToTalk v1.11.1.0 or lower and who are using Amazon Polly:
 ---
 * [FFXIVCharacters & Locations for Amazon Polly](https://downgit.github.io/#/home?url=https://github.com/karashiiro/TextToTalk/tree/main/lexicons/Characters-Locations-Polly) managed by [johnysandels](https://github.com/johnysandels) and [ryankhart](https://github.com/ryankhart)
 
