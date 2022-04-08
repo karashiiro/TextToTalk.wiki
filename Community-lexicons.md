@@ -1,5 +1,9 @@
-This is a list of lexicons created by users. Comments on lexicons happen mostly in [this](https://github.com/karashiiro/TextToTalk/discussions/62) issue.
+This is a list of lexicons created by users.
 
+Join the discussion and suggest new mispronounced words to add to the community lexicon. GitHub pull requests are also welcome!
+
+|[Join The Discussion](https://github.com/karashiiro/TextToTalk/discussions/62)|
+|---|
 
 
 For all users on TextToTalk v1.12.0.0 or higher:
@@ -25,5 +29,3 @@ You should now have successfully installed the community lexicon!
 ---
 Due to Amazon Polly's 4000-character limit per lexicon and 5-lexicon limit, users on v1.11.1.0 or lower must keep multiple lexicons (no more than 5) at less than 4000 characters per file. This issue is handled automatically on 1.12.0.0 and higher.
 * [FFXIVCharacters & Locations for Amazon Polly](https://downgit.github.io/#/home?url=https://github.com/karashiiro/TextToTalk/tree/main/lexicons/Characters-Locations-Polly) managed by [johnysandels](https://github.com/johnysandels) and [ryankhart](https://github.com/ryankhart)
-
-If you notice a word isn't included, check to see if the file here has been updated, and if it's still not included you can suggest it [here](https://github.com/karashiiro/TextToTalk/discussions/62) or make a pull request, if you know how to use git. We get on it pretty fast!
