@@ -4,3 +4,4 @@ Table of Contents
 * [Community Lexicons](https://github.com/karashiiro/TextToTalk/wiki/Community-lexicons)
 * [Adding NPCs to the Ungendered Overrides List](https://github.com/karashiiro/TextToTalk/wiki/Adding-NPCs-to-the-Ungendered-Overrides-List)
 * [Creating access keys for Amazon Polly](https://github.com/karashiiro/TextToTalk/wiki/Creating-access-keys-for-Amazon-Polly)
+* [Amazon Polly preferred regions](https://github.com/karashiiro/TextToTalk/wiki/Amazon-Polly-preferred-regions)
