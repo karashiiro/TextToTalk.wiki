@@ -35,5 +35,5 @@ The Amazon Polly backend requires AWS access keys to submit TTS requests. This g
 11. Select **Create access key**:
 <img width="839" alt="11" src="https://user-images.githubusercontent.com/49822414/215562976-be6dd513-6753-4313-9881-7626050645ea.png">
 
-12. The access keys will be created. After exiting the page, you will not be able to access them, and you will need to go back to step 7. Clicking the icon next to each key will copy it to your clipboard, allowing you to paste it into TextToTalk's configuration window.
+12. The access keys will be created. After exiting the page, you will not be able to access them, and you will need to go back to step 7. Clicking the icon next to each key will copy it to your clipboard, allowing you to paste it into TextToTalk's configuration window. **Access key** is the access key you should use, and **Secret access key** is the secret key you should use.
 <img width="852" alt="12" src="https://user-images.githubusercontent.com/49822414/215562997-61983c55-0aef-4aca-a884-74f612c50889.png">
