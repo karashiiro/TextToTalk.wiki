@@ -8,6 +8,6 @@ Joanna|US English
 Lupe|US Spanish
 Amy|British English
 
-### References
+# References
 
 * [NTTS Newscaster Speaking Style](https://docs.aws.amazon.com/polly/latest/dg/ntts-speakingstyles.html)
