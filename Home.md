@@ -17,4 +17,4 @@ Table of Contents
 
 ## WebSocket
 
-* [TextToTalk_Websocket](https://github.com/FortuneTTS/TextToTalk_Websocket): A useful example of connecting to the WebSocket backend for TTS.
+* [TextToTalk_Websocket](https://github.com/FortuneTTS/TextToTalk_Websocket): A useful example of connecting to the WebSocket backend for TTS playback.
