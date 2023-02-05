@@ -2,6 +2,7 @@ Table of Contents
 ---
 * [General](#general)
 * [Amazon Polly](#amazon-polly)
+* [WebSocket](#websocket)
 
 ## General
 
@@ -13,3 +14,7 @@ Table of Contents
 * [Creating access keys for Amazon Polly](https://github.com/karashiiro/TextToTalk/wiki/Creating-access-keys-for-Amazon-Polly)
 * [Amazon Polly preferred regions](https://github.com/karashiiro/TextToTalk/wiki/Amazon-Polly-preferred-regions)
 * [Amazon Polly Newscaster speaking style](https://github.com/karashiiro/TextToTalk/wiki/Amazon-Polly-Newscaster-speaking-style)
+
+## WebSocket
+
+* [TextToTalk_Websocket](https://github.com/FortuneTTS/TextToTalk_Websocket): A useful example of connecting to the WebSocket backend for TTS.
