@@ -1,5 +1,7 @@
 Table of Contents
 ---
+* [General](#general)
+* [Amazon Polly](#amazon-polly)
 
 ## General
 
@@ -8,6 +10,6 @@ Table of Contents
 
 ## Amazon Polly
 
-[Creating access keys for Amazon Polly](https://github.com/karashiiro/TextToTalk/wiki/Creating-access-keys-for-Amazon-Polly)
-[Amazon Polly preferred regions](https://github.com/karashiiro/TextToTalk/wiki/Amazon-Polly-preferred-regions)
-[Amazon Polly Newscaster speaking style](https://github.com/karashiiro/TextToTalk/wiki/Amazon-Polly-Newscaster-speaking-style)
+* [Creating access keys for Amazon Polly](https://github.com/karashiiro/TextToTalk/wiki/Creating-access-keys-for-Amazon-Polly)
+* [Amazon Polly preferred regions](https://github.com/karashiiro/TextToTalk/wiki/Amazon-Polly-preferred-regions)
+* [Amazon Polly Newscaster speaking style](https://github.com/karashiiro/TextToTalk/wiki/Amazon-Polly-Newscaster-speaking-style)
