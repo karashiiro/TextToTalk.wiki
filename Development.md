@@ -7,6 +7,8 @@
 > If the build fails due to `ConfigComponents` not being found, make sure you're using the latest version of the .NET SDK. `ConfigComponents` uses Roslyn source generators, which may fail if the latest version of the SDK is not installed.
 4. Find the built plugin at `src/TextToTalk/bin/Debug/net8.0/TextToTalk.dll` - this should be loaded as a dev plugin in Dalamud.
 
+Once the plugin successfully builds from the command line, the solution file can be opened in your IDE of choice, and additional issues may be debugged from there.
+
 # Text event logging
 In debug builds, all text events that make it to the plugin's event processing pipeline (some events may be filtered out before reaching the pipeline, depending on your settings) are logged to a [LiteDB](https://www.litedb.org) database called `log.db`, in the plugin's configuration directory. This file can be opened with [LiteDB.Studio](https://github.com/mbdavid/LiteDB.Studio/releases) and queried with SQL.
 
