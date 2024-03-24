@@ -1,3 +1,12 @@
+# Setup
+1. Clone the repo somewhere: `git clone https://github.com/karashiiro/TextToTalk; cd TextToTalk/src`
+2. Clone any submodules within the repo: `git submodule update --init --recursive`
+3. Try building the repo from the command line: `dotnet build`
+> If the build fails due to Dalamud not being found, make sure Dalamud is installed on your system. If you plan to build against your own Dalamud build output, set the `DALAMUD_DEV` environment variable to the path of your Dalamud build output directory. On Linux, ensure your `DALAMUD_HOME` variable is set to your installation's Dalamud directory. At the time of writing, the build system's Dalamud path detection is configured [here](https://github.com/karashiiro/TextToTalk/blob/33677f9778edff8468d8310d6c35de8e9e1629cb/src/TextToTalk/TextToTalk.csproj#L60-L75).
+
+> If the build fails due to `ConfigComponents` not being found, make sure you're using the latest version of the .NET SDK. `ConfigComponents` uses Roslyn source generators, which may fail if the latest version of the SDK is not installed.
+4. Find the built plugin at `src/TextToTalk/bin/Debug/net8.0/TextToTalk.dll` - this should be loaded as a dev plugin in Dalamud.
+
 # Text event logging
 In debug builds, all text events that make it to the plugin's event processing pipeline (some events may be filtered out before reaching the pipeline, depending on your settings) are logged to a [LiteDB](https://www.litedb.org) database called `log.db`, in the plugin's configuration directory. This file can be opened with [LiteDB.Studio](https://github.com/mbdavid/LiteDB.Studio/releases) and queried with SQL.
 
