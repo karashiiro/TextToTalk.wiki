@@ -3,6 +3,7 @@ Table of Contents
 * [General](#general)
 * [Amazon Polly](#amazon-polly)
 * [WebSocket](#websocket)
+* [Development](#development)
 
 ## General
 
