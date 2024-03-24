@@ -1,5 +1,5 @@
 # Text event logging
-In debug builds, all text events are logged to a [LiteDB](https://www.litedb.org) database called `log.db`, in the plugin's configuration directory. This file can be opened with [LiteDB.Studio](https://github.com/mbdavid/LiteDB.Studio/releases) and queried with SQL.
+In debug builds, all text events that make it to the plugin's event processing pipeline (some events may be filtered out before reaching the pipeline, depending on your settings) are logged to a [LiteDB](https://www.litedb.org) database called `log.db`, in the plugin's configuration directory. This file can be opened with [LiteDB.Studio](https://github.com/mbdavid/LiteDB.Studio/releases) and queried with SQL.
 
 Note that the database uses a write-ahead log, and does not update the main database until the database is checkpointed - either when the WAL reaches a large enough size or when the plugin unloads. For this reason, it's best to only connect to the database after unloading the plugin. LiteDB.Studio can connect to the database while the plugin is also using the database, but note that plugin reloads may break and require restarting the game.
 
