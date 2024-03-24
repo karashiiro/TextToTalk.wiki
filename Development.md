@@ -1,7 +1,7 @@
 # Setup
 1. Clone the repo somewhere: `git clone https://github.com/karashiiro/TextToTalk; cd TextToTalk/src`
 2. Clone any submodules within the repo: `git submodule update --init --recursive`
-3. Try building the repo from the command line: `dotnet build`
+3. Try building the repo from the command line: `dotnet restore; dotnet build`
 > If the build fails due to Dalamud not being found, make sure Dalamud is installed on your system. If you plan to build against your own Dalamud build output, set the `DALAMUD_DEV` environment variable to the path of your Dalamud build output directory. On Linux, ensure your `DALAMUD_HOME` variable is set to your installation's Dalamud directory. At the time of writing, the build system's Dalamud path detection is configured [here](https://github.com/karashiiro/TextToTalk/blob/33677f9778edff8468d8310d6c35de8e9e1629cb/src/TextToTalk/TextToTalk.csproj#L60-L75).
 
 > If the build fails due to `ConfigComponents` not being found, make sure you're using the latest version of the .NET SDK. `ConfigComponents` uses Roslyn source generators, which may fail if the latest version of the SDK is not installed.
