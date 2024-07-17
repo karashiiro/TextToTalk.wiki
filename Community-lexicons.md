@@ -18,3 +18,7 @@ Downloading Lexicons
 <img src="https://github.com/user-attachments/assets/032e0e06-99c3-4ca2-87d8-b249d07789dc" height="400" />
 
 Downloading lexicons through the in-game repository allows you to receive ongoing updates as we add more words to correct the pronunciation of.
+
+Recommended Amazon Polly Voices
+---
+Brian is the recommended voice for males, and Amy is the recommended voice for females due to how clearly they tend to anunciate.
